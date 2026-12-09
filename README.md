@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/bweb2552/leetcode_questions/tree/master/0412-fizz-buzz) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/bweb2552/leetcode_questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
@@ -57,8 +58,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/bweb2552/leetcode_questions/tree/master/0020-valid-parentheses) |
+| [0412-fizz-buzz](https://github.com/bweb2552/leetcode_questions/tree/master/0412-fizz-buzz) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/bweb2552/leetcode_questions/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/bweb2552/leetcode_questions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
