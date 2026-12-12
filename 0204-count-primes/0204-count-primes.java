@@ -1,22 +1,21 @@
 class Solution {
     public int countPrimes(int n) {
-        int[] p=new int[n+1];
-        if(n<2){
-            return 0;
-        }
-        for(int i=0;i<n;i++)p[i]=1;
-        p[0]=0;p[1]=0;
-        for(int i=2;i*i<n;i++){
-            if(p[i]==1){
-                for(int j=i*i;j<n;j+=i){
-                    p[j]=0;
+        if(n<=2)return 0;
+        boolean[] sieves=new boolean[n];
+        for(int index=0;index<n;index++)
+                  sieves[index]=true;
+            sieves[0]=false;sieves[1]=false;
+            for(int index=2;index*index<n;index++){
+                if(sieves[index]){
+                    for(int jack=index*index;jack<n;jack+=index)sieves[jack]=false;
+
                 }
             }
-        }
-        int c=0;
-        for(int i=2;i<n;i++){
-            if(p[i]==1) c++;
-        }
-        return c;
+            int count=0;
+            for(int index=2;index<n;index++){
+                if(sieves[index])count++;
+            }
+            return count;    
+            }
+             
     }
-}
