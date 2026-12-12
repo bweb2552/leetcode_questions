@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/bweb2552/leetcode_questions/tree/master/0035-search-insert-position) |
+| [0204-count-primes](https://github.com/bweb2552/leetcode_questions/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/bweb2552/leetcode_questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Binary Search
 |  |
@@ -18,11 +19,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/bweb2552/leetcode_questions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/bweb2552/leetcode_questions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/bweb2552/leetcode_questions/tree/master/0050-powx-n) |
+| [0204-count-primes](https://github.com/bweb2552/leetcode_questions/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/bweb2552/leetcode_questions/tree/master/0412-fizz-buzz) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/bweb2552/leetcode_questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/bweb2552/leetcode_questions/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/bweb2552/leetcode_questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
@@ -71,4 +74,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/bweb2552/leetcode_questions/tree/master/0412-fizz-buzz) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/bweb2552/leetcode_questions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/bweb2552/leetcode_questions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/bweb2552/leetcode_questions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/bweb2552/leetcode_questions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
